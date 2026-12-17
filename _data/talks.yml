@@ -10,6 +10,7 @@
 #   place:    City or institution
 #   url:      Link to the event
 #   slides:   /talks/2027-03-oxford.pdf   (put the PDF in the talks/ folder)
+#   writeup:  /talks/....pdf  (a written version of the talk, e.g. LaTeX notes)
 #   video:    https://...
 #   abstract: Optional, shown in small print.
 #
@@ -150,3 +151,42 @@
   event: ITMP Seminar
   place: Lomonosov Moscow State University
   slides: /talks/2024-05-msu-moscow.pdf
+
+- date: 2012-10-26
+  title: Supersymmetry of hyperbolic monopoles
+  event: BlaineFest 2012
+  place: Stony Brook University
+  slides: /talks/2012-10-blainefest-stony-brook.pdf
+
+- date: 2013-12-12
+  title: Hyperbolic monopoles and supersymmetry
+  event: hep-th seminar
+  place: Tōkyō
+  slides: /talks/2013-12-tokyo.pdf
+
+- date: 2015-12-14
+  title: "When Nahm met Tanaka: a novel approach to the classification of supergravity backgrounds"
+  event: Geometry Seminar (in Spanish), Hitchin Lab
+  place: ICMAT, Madrid
+  writeup: /talks/2015-12-icmat-writeup.pdf
+
+- date: 2016-02-18
+  title: Killing superalgebras and their uses
+  event: Rencontres Théoriciennes
+  place: Institut Henri Poincaré, Paris
+  writeup: /talks/2016-02-ihp-writeup.pdf
+
+- date: 2016-06-13
+  title: (The algebraic structure of) Killing superalgebras
+  place: Leibniz Universität Hannover
+  slides: /talks/2016-06-hannover.pdf
+
+- date: 2016-06-17
+  title: (The algebraic structure of) Killing superalgebras
+  event: Hodge Day
+  slides: /talks/2016-06-hodge-day.pdf
+
+- date: 2020-05-14
+  title: Supersymmetry & Lie algebra deformations
+  place: UCN
+  slides: /talks/2020-05-ucn.pdf
