@@ -5,6 +5,7 @@
 #   date:     2027-03-14
 #   title:    Talk title, LaTeX allowed: $\mathfrak{so}(3)$
 #   subtitle: Optional second line
+#   when:     Optional text to show instead of the exact date, e.g. August 2022
 #   event:    Name of seminar / conference
 #   place:    City or institution
 #   url:      Link to the event
@@ -89,3 +90,63 @@
   title: Supersymmetric supergravity backgrounds via Lie superalgebras
   event: Hull Fest (Chris Hull's 60th birthday)
   slides: /talks/2017-04-hull-fest.pdf
+
+- date: 2019-04-30
+  title: Geometry and symmetries of homogeneous kinematical spacetimes
+  event: DAMTP seminar
+  place: University of Cambridge
+  slides: /talks/2019-04-damtp.pdf
+
+- date: 2019-09-02
+  title: Homogeneous kinematical spacetimes
+  event: XXVIII International Fall Workshop on Geometry and Physics (IFWGP)
+  place: ICMAT, Madrid
+  slides: /talks/2019-09-ifwgp-madrid.pdf
+
+- date: 2019-11-16
+  title: Kinematical (super)spacetimes
+  event: NBMPS Seminar 57
+  place: Durham
+  slides: /talks/2019-11-nbmps57-durham.pdf
+
+- date: 2020-09-07
+  title: Kinematical G-structures and their intrinsic torsion
+  event: Dmitri@80
+  slides: /talks/2020-09-dmitri80.pdf
+
+- date: 2020-11-25
+  title: Geometric structures of space and time
+  place: Bogotá
+  slides: /talks/2020-11-bogota.pdf
+
+- date: 2022-08-23
+  when: August 2022
+  title: (Almost) everything you ever wanted to know about four-dimensional supersymmetry
+  subtitle: (*but were afraid to ask)
+  event: Geometric structures and supersymmetry
+  place: Universitetet i Tromsø
+  slides: /talks/2022-08-tromso.pdf
+
+- date: 2022-09-12
+  title: The many faces of Carroll/Galilei duality
+  event: Carroll Workshop
+  place: UMONS, Mons
+  slides: /talks/2022-09-mons.pdf
+
+- date: 2022-09-28
+  title: Duality in non-lorentzian geometry
+  place: La Plata
+  slides: /talks/2022-09-la-plata.pdf
+
+- date: 2022-12-07
+  title: Particle dynamics on homogeneous galilean spacetimes
+  event: Floris Takens seminar
+  place: Groningen
+  slides: /talks/2022-12-groningen.pdf
+
+- date: 2024-05-22
+  title: A kinematical Erlanger Programme
+  subtitle: “Physics from symmetry”
+  event: ITMP Seminar
+  place: Lomonosov Moscow State University
+  slides: /talks/2024-05-msu-moscow.pdf
