@@ -50,6 +50,7 @@ main { min-height: 60vh; }
 .entries { list-style: none; padding: 0; margin: 0; }
 .entry { margin: 0 0 1.1rem; }
 .entry .title { font-weight: 600; }
+.entry .subtitle { font-style: italic; }
 .entry .meta { color: var(--muted); font-size: .9rem; }
 .entry .links { font-family: var(--sans); font-size: .72rem; text-transform: uppercase; letter-spacing: .04em; }
 .entry .links a { margin-right: .7rem; }

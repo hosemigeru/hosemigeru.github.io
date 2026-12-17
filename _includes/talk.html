@@ -1,8 +1,9 @@
 {% assign t = include.talk %}
 <li class="entry">
   <div class="title">{{ t.title }}</div>
+  {% if t.subtitle %}<div class="subtitle">{{ t.subtitle }}</div>{% endif %}
   <div class="meta">
-    {{ t.date | date: "%-d %B %Y" }}{% if t.event %} · {% if t.url %}<a href="{{ t.url }}">{{ t.event }}</a>{% else %}{{ t.event }}{% endif %}{% endif %}{% if t.place %}, {{ t.place }}{% endif %}
+    {{ t.date | date: "%-d %B %Y" }}{% if t.event or t.place %} · {% endif %}{% if t.event %}{% if t.url %}<a href="{{ t.url }}">{{ t.event }}</a>{% else %}{{ t.event }}{% endif %}{% if t.place %}, {% endif %}{% endif %}{{ t.place }}
   </div>
   {% if t.slides or t.video %}<div class="links">
     {% if t.slides %}<a href="{{ t.slides | relative_url }}">slides</a>{% endif %}

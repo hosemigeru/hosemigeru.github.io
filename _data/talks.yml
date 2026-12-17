@@ -4,6 +4,7 @@
 # Fields (only date and title are required):
 #   date:     2027-03-14
 #   title:    Talk title, LaTeX allowed: $\mathfrak{so}(3)$
+#   subtitle: Optional second line
 #   event:    Name of seminar / conference
 #   place:    City or institution
 #   url:      Link to the event
@@ -18,4 +19,45 @@
 #   event: Mathematical Physics Seminar
 #   place: Oxford
 #   slides: /talks/2027-03-oxford.pdf
-[]
+- date: 2026-01-15
+  title: Non-relativistic string spectra
+  event: NordGrav 2026
+  place: Iquique, Chile
+  slides: /talks/2026-01-nordgrav-iquique.pdf
+
+- date: 2026-06-15
+  title: The spectrum of the bosonic ambitwistor string
+  event: Solvay Carroll Workshop
+  place: Brussels
+  slides: /talks/2026-06-solvay-brussels.pdf
+
+- date: 2026-06-24
+  title: Classical and quantum particles of the Galilei and Carroll groups
+  subtitle: Scenes from a kinematical Erlanger Programme
+  place: Collège de France, Paris
+  slides: /talks/2026-06-college-de-france.pdf
+
+- date: 2026-09-02
+  title: Non-lorentzian spacetimes
+  subtitle: Homogeneous spacetimes with low coisotropy
+  event: XXXIV International Fall Workshop on Geometry and Physics (IFWGP)
+  place: Universitat Rovira i Virgili, Tarragona
+  slides: /talks/2026-09-ifwgp-tarragona.pdf
+
+- date: 2026-09-21
+  title: Riemann and Physics
+  subtitle: (What has Riemann ever done for us?!)
+  place: London Mathematical Society
+  slides: /talks/2026-09-riemann.pdf
+
+- date: 2026-10-28
+  title: BMS strings
+  subtitle: Quantisation and spectra of non-lorentzian bosonic strings
+  place: University of Hertfordshire
+  slides: /talks/2026-10-hertfordshire.pdf
+
+- date: 2026-12-01
+  title: A kinematical Erlangen Programme
+  subtitle: Physics from Symmetry
+  place: University of Newcastle
+  slides: /talks/2026-12-newcastle.pdf
