@@ -14,6 +14,36 @@
 #     level:  1st year
 #     url:    (optional)
 
-notes: []
+notes:
+  - title: Spacetime G-structures
+    year: 2023
+    pdf: /notes/spacetime-g-structures.pdf
+    course: GRIEG lectures, Fall 2023
+    about: Handwritten notes for three lectures.
+
+  - title: Geometric construction of Lie (super)algebras and their physical applications
+    year: 2017
+    pdf: /notes/geometric-lie-superalgebras.pdf
+    course: Lectures at the MCTP, Tuxtla Gutiérrez, June 2017
+
+  - title: Lectures on Calibrated Geometry
+    year: 2011
+    pdf: /notes/calibrated-geometry.pdf
+    course: Lectures at the Universidad de Murcia, May 2011
+
+  - title: Spin Geometry
+    year: 2010
+    pdf: /notes/spin-geometry.pdf
+    course: Postgraduate course, University of Edinburgh, Spring 2010
+
+  - title: Gauge Theory
+    year: 2006
+    pdf: /notes/gauge-theory.pdf
+    course: Postgraduate course, University of Edinburgh, Spring 2006
+    about: Notes for the first few lectures.
+
+  - title: Electromagnetic Duality for Children
+    year: 1998
+    pdf: /notes/em-duality-for-children.pdf
 
 courses: []

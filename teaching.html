@@ -14,7 +14,7 @@ platform. Lecture notes I make publicly available are collected here.</p>
 {% for n in t.notes %}
 <li class="entry">
   <div class="title"><a href="{{ n.pdf | relative_url }}">{{ n.title }}</a></div>
-  <div class="meta">{% if n.course %}{{ n.course }}, {% endif %}{{ n.year }}{% if n.about %}. {{ n.about }}{% endif %}</div>
+  <div class="meta">{% if n.course %}{{ n.course }}{% else %}{{ n.year }}{% endif %}{% if n.about %}. {{ n.about }}{% endif %}</div>
 </li>
 {% endfor %}
 {% for p in site.data.papers %}{% if p.notes %}{% include paper.html paper=p notags=true %}{% endif %}{% endfor %}
