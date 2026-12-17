@@ -342,3 +342,10 @@
   event: HelgaFest
   place: Greifswald
   slides: /talks/2014-03-helgafest-greifswald.pdf
+
+- date: 2006-09-08
+  title: Inspired by Hitchin
+  subtitle: (“Physics”)
+  event: Conference for Nigel Hitchin's 60th birthday
+  place: CSIC, Madrid
+  slides: /talks/2006-09-hitchin60-madrid.pdf
