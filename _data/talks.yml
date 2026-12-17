@@ -61,3 +61,31 @@
   subtitle: Physics from Symmetry
   place: University of Newcastle
   slides: /talks/2026-12-newcastle.pdf
+
+- date: 2024-05-03
+  title: Non-lorentzian spacetimes
+  subtitle: Symmetry, geometry and dynamics
+  place: University of Surrey
+  slides: /talks/2024-05-surrey.pdf
+
+- date: 2024-05-16
+  title: Generalised BMS strings
+  subtitle: BRST complexes and embedding theorems
+  place: Niels Bohr Institute, Copenhagen
+  slides: /talks/2024-05-nbi.pdf
+
+- date: 2024-09-17
+  title: A kinematical Erlanger Programme
+  subtitle: Physics from symmetry
+  event: Madrid's Polygonal Gravity Seminar
+  place: IFT UAM, Madrid
+  slides: /talks/2024-09-madrid.pdf
+
+- date: 2017-03-01
+  title: An Erlangen Programme for Supergravity
+  slides: /talks/2017-03-arc.pdf
+
+- date: 2017-04-29
+  title: Supersymmetric supergravity backgrounds via Lie superalgebras
+  event: Hull Fest (Chris Hull's 60th birthday)
+  slides: /talks/2017-04-hull-fest.pdf
