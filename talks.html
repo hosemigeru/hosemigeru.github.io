@@ -1,0 +1,38 @@
+---
+layout: default
+title: Talks
+permalink: /talks/
+---
+{% assign now = site.time | date: "%Y-%m-%d" %}
+{% assign talks = site.data.talks | sort: "date" | reverse %}
+{% assign upcoming = "" | split: "" %}{% assign past = "" | split: "" %}
+{% for t in talks %}
+  {% assign d = t.date | date: "%Y-%m-%d" %}
+  {% if d >= now %}{% assign upcoming = upcoming | push: t %}{% else %}{% assign past = past | push: t %}{% endif %}
+{% endfor %}
+
+{% if talks.size == 0 %}
+<p>Slides of recent talks will appear here.</p>
+{% endif %}
+
+{% if upcoming.size > 0 %}
+<h2>Upcoming</h2>
+<ul class="entries">
+{% for t in upcoming reversed %}{% include talk.html talk=t %}{% endfor %}
+</ul>
+{% endif %}
+
+{% if past.size > 0 %}
+<h2>Past talks</h2>
+{% assign current_year = nil %}
+{% for t in past %}
+  {% assign y = t.date | date: "%Y" %}
+  {% if y != current_year %}
+    {% unless forloop.first %}</ul>{% endunless %}
+    <h3 class="year">{{ y }}</h3><ul class="entries">
+    {% assign current_year = y %}
+  {% endif %}
+  {% include talk.html talk=t %}
+  {% if forloop.last %}</ul>{% endif %}
+{% endfor %}
+{% endif %}

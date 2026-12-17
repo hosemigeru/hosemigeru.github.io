@@ -1,0 +1,38 @@
+title: José Figueroa-O'Farrill
+description: Professor of Geometric Physics, School of Mathematics, University of Edinburgh
+url: https://hosemigeru.github.io
+baseurl: ""
+
+author:
+  name: José Miguel Figueroa-O'Farrill
+  position: Professor of Geometric Physics
+  department: School of Mathematics
+  institution: University of Edinburgh
+  email: j.m.figueroa@ed.ac.uk
+  orcid: 0000-0002-9308-9360
+  inspire: J.M.Figueroa.O.Farrill.1
+  arxiv: "https://arxiv.org/search/?searchtype=author&query=Figueroa-O%27Farrill%2C+J"
+  stackexchange: https://stackexchange.com/users/174410
+  github: hosemigeru
+
+# Main navigation (in order)
+nav:
+  - { title: Home,     url: / }
+  - { title: Research, url: /research/ }
+  - { title: Papers,   url: /papers/ }
+  - { title: Talks,    url: /talks/ }
+  - { title: Teaching, url: /teaching/ }
+  - { title: CV,       url: /cv/ }
+  - { title: Contact,  url: /contact/ }
+
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+  input: GFM
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts/
+  - vendor/

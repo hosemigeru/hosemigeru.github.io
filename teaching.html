@@ -1,0 +1,33 @@
+---
+layout: default
+title: Teaching
+permalink: /teaching/
+---
+{% assign t = site.data.teaching %}
+
+<p>Materials for my current University of Edinburgh courses are on the university's learning
+platform. Lecture notes I make publicly available are collected here.</p>
+
+<h2>Lecture notes</h2>
+
+<ul class="entries">
+{% for n in t.notes %}
+<li class="entry">
+  <div class="title"><a href="{{ n.pdf | relative_url }}">{{ n.title }}</a></div>
+  <div class="meta">{% if n.course %}{{ n.course }}, {% endif %}{{ n.year }}{% if n.about %}. {{ n.about }}{% endif %}</div>
+</li>
+{% endfor %}
+{% for p in site.data.papers %}{% if p.notes %}{% include paper.html paper=p notags=true %}{% endif %}{% endfor %}
+</ul>
+
+{% if t.courses.size > 0 %}
+<h2>Courses</h2>
+<ul class="entries">
+{% for c in t.courses %}
+<li class="entry">
+  <div class="title">{% if c.url %}<a href="{{ c.url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</div>
+  <div class="meta">{{ c.level }}{% if c.level and c.years %} · {% endif %}{{ c.years }}</div>
+</li>
+{% endfor %}
+</ul>
+{% endif %}

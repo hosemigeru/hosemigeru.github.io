@@ -1,0 +1,16 @@
+{% assign p = include.paper %}
+<li class="entry" data-tags="{{ p.tags | join: ' ' }}">
+  <div class="title">
+    {% if p.arxiv != "" %}<a href="https://arxiv.org/abs/{{ p.arxiv }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
+  </div>
+  <div class="meta">
+    {% if p.authors.size > 0 %}with {{ p.authors | array_to_sentence_string }}. {% endif %}
+    {% if p.type == "thesis" %}PhD thesis. {% endif %}
+    {% if p.journal != "" %}{% if p.doi != "" %}<a href="https://doi.org/{{ p.doi }}">{{ p.journal }}</a>{% else %}{{ p.journal }}{% endif %}{% elsif p.arxiv != "" %}Preprint{% endif %}
+  </div>
+  <div class="links">
+    {% if p.arxiv != "" %}<a href="https://arxiv.org/pdf/{{ p.arxiv }}">pdf</a><a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}
+    {% if p.inspire %}<a href="https://inspirehep.net/literature/{{ p.inspire }}">INSPIRE</a>{% endif %}
+    {% unless include.notags %}{% for t in p.tags %}{% assign tag = site.data.tags | where: "slug", t | first %}<span class="tag" data-tag="{{ t }}" title="Show only this topic">{{ tag.name | default: t }}</span>{% endfor %}{% endunless %}
+  </div>
+</li>

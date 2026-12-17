@@ -1,0 +1,33 @@
+# Research topics used to tag papers (in the order they are shown).
+# slug: the word used in _data/papers.yml under `tags:`
+# name: what visitors see.  blurb: one line on the Research page.
+- slug: kla
+  name: Kinematical Lie algebras & homogeneous spacetimes
+  blurb: Classification of kinematical Lie algebras and the homogeneous spacetimes they describe, via deformation theory and beyond.
+- slug: nonlorentzian
+  name: Non-lorentzian geometry & physics
+  blurb: Carrollian, galilean and Lifshitz geometries, their particles and gravities; fractons and planons.
+- slug: bms
+  name: BMS, celestial & BRST quantisation
+  blurb: BMS-like algebras, celestial and carrollian structures at infinity, and BRST quantisation of non-relativistic and carrollian strings.
+- slug: killing
+  name: Killing superalgebras & Spencer cohomology
+  blurb: Killing superalgebras of supersymmetric backgrounds, filtered deformations and Spencer cohomology.
+- slug: backgrounds
+  name: Supersymmetric supergravity backgrounds
+  blurb: Homogeneity, maximal supersymmetry, Penrose limits, quotients and Kaluza–Klein reductions of supergravity backgrounds.
+- slug: branes
+  name: Branes, calibrations & gauge theory
+  blurb: Brane configurations, calibrated geometry, D-branes and higher-dimensional gauge theory.
+- slug: 3algebras
+  name: 3-algebras & M2-branes
+  blurb: Metric Lie n-algebras and the Bagger–Lambert and superconformal Chern–Simons theories of M2-branes.
+- slug: wzw
+  name: WZW models & superconformal algebras
+  blurb: Gauged and nonreductive WZW models, N=2 structures, equivariant cohomology and string embeddings.
+- slug: walgebras
+  name: W-algebras & integrable hierarchies
+  blurb: Classical and quantum W-algebras, KP and KdV hierarchies and their supersymmetric versions.
+- slug: brst
+  name: BRST cohomology
+  blurb: Homological and geometric aspects of BRST quantisation.

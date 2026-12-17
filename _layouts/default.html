@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  {% include mathjax.html %}
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav>
+      {% for item in site.nav %}
+        {% assign active = false %}
+        {% if item.url == "/" and page.url == "/" %}{% assign active = true %}
+        {% elsif item.url != "/" and page.url contains item.url %}{% assign active = true %}{% endif %}
+        <a href="{{ item.url | relative_url }}"{% if active %} class="active"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+
+  <main>
+    {% if page.title and page.url != "/" %}<h1>{{ page.title }}</h1>{% endif %}
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      <a href="{{ site.author.arxiv }}">arXiv</a> ·
+      <a href="https://inspirehep.net/authors?q={{ site.author.inspire }}">INSPIRE</a> ·
+      <a href="https://orcid.org/{{ site.author.orcid }}">ORCID</a> ·
+      <a href="https://github.com/{{ site.author.github }}">GitHub</a> ·
+      <a href="{{ site.author.stackexchange }}">Stack Exchange</a>
+    </p>
+    <p>© {{ site.time | date: "%Y" }} {{ site.author.name }} · Last updated {{ site.time | date: "%-d %B %Y" }}</p>
+  </footer>
+</body>
+</html>

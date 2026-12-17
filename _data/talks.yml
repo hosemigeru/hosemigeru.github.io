@@ -1,0 +1,21 @@
+# Talks and seminars. Add a new one at the top; order doesn't matter, the page sorts by date.
+# Upcoming talks (date in the future) are shown separately at the top of the page.
+#
+# Fields (only date and title are required):
+#   date:     2027-03-14
+#   title:    Talk title, LaTeX allowed: $\mathfrak{so}(3)$
+#   event:    Name of seminar / conference
+#   place:    City or institution
+#   url:      Link to the event
+#   slides:   /talks/2027-03-oxford.pdf   (put the PDF in the talks/ folder)
+#   video:    https://...
+#   abstract: Optional, shown in small print.
+#
+# Example (delete the leading '# ' to use it):
+#
+# - date: 2027-03-14
+#   title: Carrollian particles and their quantisation
+#   event: Mathematical Physics Seminar
+#   place: Oxford
+#   slides: /talks/2027-03-oxford.pdf
+[]

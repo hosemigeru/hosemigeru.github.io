@@ -1,0 +1,59 @@
+---
+layout: default
+title: Papers
+permalink: /papers/
+---
+{% assign papers = site.data.papers %}
+
+<p>All my papers, newest first. Click a topic to narrow the list, or switch to the view grouped by topic.
+The list is kept in sync with <a href="https://inspirehep.net/authors?q={{ site.author.inspire }}">INSPIRE</a>.</p>
+
+<div class="controls">
+  <div class="chips" id="chips">
+    <button class="chip on" data-tag="">All<span class="n">{{ papers.size }}</span></button>
+    {% for tag in site.data.tags %}
+      {% assign n = 0 %}{% for p in papers %}{% if p.tags contains tag.slug %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+      <button class="chip" data-tag="{{ tag.slug }}">{{ tag.name }}<span class="n">{{ n }}</span></button>
+    {% endfor %}
+  </div>
+  <div class="views">
+    <button class="on" data-view="list">Newest first</button>
+    <button data-view="topics">By topic</button>
+    <span class="count" id="count"></span>
+  </div>
+</div>
+
+<!-- Default view: reverse chronological -->
+<div id="view-list">
+  {% assign current_year = nil %}
+  {% for p in papers %}
+    {% if p.year != current_year %}
+      {% unless forloop.first %}</ul>{% endunless %}
+      <h3 class="year" data-year="{{ p.year }}">{{ p.year }}</h3>
+      <ul class="entries">
+      {% assign current_year = p.year %}
+    {% endif %}
+    {% include paper.html paper=p %}
+    {% if forloop.last %}</ul>{% endif %}
+  {% endfor %}
+</div>
+
+<!-- Alternative view: grouped by topic (a paper can appear under several) -->
+<div id="view-topics" class="hidden">
+  {% for tag in site.data.tags %}
+    <section data-topic="{{ tag.slug }}">
+      <h2 id="topic-{{ tag.slug }}">{{ tag.name }}</h2>
+      <ul class="entries">
+        {% for p in papers %}{% if p.tags contains tag.slug %}{% include paper.html paper=p notags=true %}{% endif %}{% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+  <section data-topic="">
+    <h2 id="topic-other">Other</h2>
+    <ul class="entries">
+      {% for p in papers %}{% if p.tags.size == 0 %}{% include paper.html paper=p notags=true %}{% endif %}{% endfor %}
+    </ul>
+  </section>
+</div>
+
+<script src="{{ '/assets/js/papers.js' | relative_url }}"></script>

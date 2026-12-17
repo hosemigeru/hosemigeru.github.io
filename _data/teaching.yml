@@ -1,0 +1,19 @@
+# Lecture notes and courses.
+# Papers marked `notes: true` in papers.yml are listed automatically as well.
+#
+# notes: PDFs you host here. Put the PDF in the notes/ folder.
+#   - title:   Lie groups and Lie algebras
+#     year:    2027
+#     pdf:     /notes/lie-groups.pdf
+#     course:  Honours course, University of Edinburgh   (optional)
+#     about:   One-line description, LaTeX allowed       (optional)
+#
+# courses: things you teach or have taught (no files needed).
+#   - title:  Linear Algebra for Informatics
+#     years:  2005–2010
+#     level:  1st year
+#     url:    (optional)
+
+notes: []
+
+courses: []
