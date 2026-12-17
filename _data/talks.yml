@@ -5,6 +5,7 @@
 #   date:     2027-03-14
 #   title:    Talk title, LaTeX allowed: $\mathfrak{so}(3)$
 #   subtitle: Optional second line
+#   language: Spanish   (optional; shown as "in Spanish")
 #   when:     Optional text to show instead of the exact date, e.g. August 2022
 #   event:    Name of seminar / conference
 #   place:    City or institution
@@ -166,7 +167,8 @@
 
 - date: 2015-12-14
   title: "When Nahm met Tanaka: a novel approach to the classification of supergravity backgrounds"
-  event: Geometry Seminar (in Spanish), Hitchin Lab
+  event: Geometry Seminar, Hitchin Lab
+  language: Spanish
   place: ICMAT, Madrid
   writeup: /talks/2015-12-icmat-writeup.pdf
 
@@ -190,3 +192,153 @@
   title: Supersymmetry & Lie algebra deformations
   place: UCN
   slides: /talks/2020-05-ucn.pdf
+
+- date: 2007-06-07
+  title: Esferas fibradas y álgebras excepcionales
+  language: Spanish
+  place: Alicante
+  slides: /talks/2007-06-alicante.pdf
+
+- date: 2007-06-20
+  title: Exceptional spheres and supergravity
+  event: NBMPS XVIII
+  place: York
+  slides: /talks/2007-06-nbmps-york.pdf
+
+- date: 2007-11-17
+  title: A geometric construction of exceptional Lie algebras
+  event: Quaternionic Structures in Algebraic Geometry (in memoriam Krzysztof Galicki)
+  place: Glasgow
+  slides: /talks/2007-11-glasgow.pdf
+
+- date: 2007-12-04
+  title: A geometric construction of exceptional Lie algebras
+  event: MAXIMALS
+  place: ICMS, Edinburgh
+  slides: /talks/2007-12-maximals-icms.pdf
+
+- date: 2008-02-13
+  title: A geometric construction of exceptional Lie algebras
+  place: Leeds
+  slides: /talks/2008-02-leeds.pdf
+
+- date: 2008-07-15
+  title: Lie n-algebras and supersymmetry
+  place: Hamburg
+  slides: /talks/2008-07-hamburg.pdf
+
+- date: 2009-03-02
+  title: Deformation theory of 3-algebras
+  place: Trinity College Dublin
+  slides: /talks/2009-03-dublin.pdf
+
+- date: 2009-06-16
+  title: Einstein manifolds and triple systems
+  place: Rome
+  slides: /talks/2009-06-rome.pdf
+
+- date: 2009-07-01
+  title: M2-branes, Einstein manifolds and triple systems
+  event: "XXV Max Born Symposium: the Planck Scale"
+  place: Wrocław
+  writeup: /talks/2009-07-wroclaw-writeup.pdf
+
+- date: 2009-09-28
+  title: M2-branes, ADE and Lie superalgebras
+  event: UTokyo hep-th Seminar
+  place: Tōkyō
+  slides: /talks/2009-09-tokyo.pdf
+
+- date: 2010-03-27
+  title: Supersymmetric M2-branes and ADE
+  event: YRM 2010
+  place: Cambridge
+  slides: /talks/2010-03-yrm-cambridge.pdf
+
+- date: 2012-05-02
+  title: Homogeneous M2 duals
+  place: Isaac Newton Institute, Cambridge
+  slides: /talks/2012-05-newton-institute.pdf
+
+- date: 2008-10-09
+  title: 3-algebras and 3d SCFTs
+  place: Granada
+  slides: /talks/2008-10-granada.pdf
+
+- date: 2007-04-22
+  when: "2007"
+  title: Killing superalgebras in supergravity
+  place: Osaka
+  slides: /talks/2007-osaka.pdf
+
+- date: 2008-11-01
+  when: November 2008
+  title: The homogeneity conjecture for supergravity backgrounds
+  subtitle: Three lectures
+  event: Higher symmetries in Physics
+  place: Universidad Complutense de Madrid
+  writeup: /talks/2008-11-ucm-writeup.pdf
+
+- date: 2011-07-04
+  title: Symmetric M-theory backgrounds
+  event: Gauge Theory and Complex Geometry
+  place: Leeds
+  slides: /talks/2011-07-leeds.pdf
+
+- date: 2011-09-06
+  title: Symmetric M-theory backgrounds
+  event: GELOGRA '11
+  place: Granada
+  slides: /talks/2011-09-gelogra-granada.pdf
+
+- date: 2012-01-24
+  title: Homogeneous supergravity backgrounds
+  event: Imperial Theory Seminar
+  place: Imperial College London
+  slides: /talks/2012-01-imperial.pdf
+
+- date: 2012-03-01
+  title: Why I like homogeneous manifolds
+  event: EDGE seminar
+  place: Edinburgh
+  slides: /talks/2012-03-edge-edinburgh.pdf
+
+- date: 2013-01-09
+  title: Espacios homogéneos en supergravedad
+  language: Spanish
+  event: Seminario Rey Pastor, Departamento de Geometría
+  place: Universidad de Murcia
+  writeup: /talks/2013-01-murcia-writeup.pdf
+
+- date: 2013-01-30
+  title: Homogeneous spaces in supergravity
+  place: Durham
+  slides: /talks/2013-01-durham.pdf
+
+- date: 2013-02-13
+  title: The homogeneity theorem for ten- and eleven-dimensional supergravities
+  slides: /talks/2013-02-homogeneity-theorem.pdf
+
+- date: 2013-03-07
+  title: The homogeneity theorem in supergravity
+  event: Workshop on homogeneous lorentzian manifolds
+  place: Madrid
+  slides: /talks/2013-03-madrid.pdf
+
+- date: 2013-04-15
+  title: Supersymmetry and homogeneous spaces
+  event: Colloquium "Analysis, Geometry and String Theory"
+  place: Hannover
+  slides: /talks/2013-04-hannover.pdf
+
+- date: 2014-03-11
+  title: Homogeneous supersymmetric supergravity backgrounds
+  event: Fields, Strings and Geometry Seminar
+  place: University of Surrey
+  slides: /talks/2014-03-surrey.pdf
+
+- date: 2014-03-18
+  title: Homogeneous lorentzian manifolds in supergravity
+  event: HelgaFest
+  place: Greifswald
+  slides: /talks/2014-03-helgafest-greifswald.pdf
