@@ -86,11 +86,15 @@
 
 - date: 2017-03-01
   title: An Erlangen Programme for Supergravity
+  event: Inaugural conference of the Arnold-Regge Center
+  place: Torino
   slides: /talks/2017-03-arc.pdf
 
 - date: 2017-04-29
   title: Supersymmetric supergravity backgrounds via Lie superalgebras
   event: Hull Fest (Chris Hull's 60th birthday)
+  url: https://plato.tp.ph.ic.ac.uk/conferences/hull60/
+  place: London
   slides: /talks/2017-04-hull-fest.pdf
 
 - date: 2019-04-30
@@ -190,7 +194,9 @@
 
 - date: 2020-05-14
   title: Supersymmetry & Lie algebra deformations
-  place: UCN
+  event: Seminario de Geometría y Física Matemática
+  url: https://mathseminars.org/talk/SGFM/3/
+  place: Universidad Católica del Norte, Antofagasta
   slides: /talks/2020-05-ucn.pdf
 
 - date: 2007-06-07

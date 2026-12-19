@@ -1,0 +1,55 @@
+---
+layout: default
+title: Spencer Research Group
+permalink: /srg/
+---
+{% assign g = site.data.srg %}
+{% capture memoriam %}{% include in-memoriam.txt %}{% endcapture %}
+
+<p>We are a small group of mathematical physicists developing a homological approach to
+supersymmetry, built on the Spencer cohomology of Lie superalgebras. So far its main uses have
+been the classification of supersymmetric supergravity backgrounds and the construction of
+supersymmetric field theories on curved spacetimes.</p>
+
+{% assign m = memoriam | strip %}
+{% if m != "" %}
+<section class="memoriam">
+  <h2>In memoriam</h2>
+  {{ memoriam | markdownify }}
+</section>
+{% endif %}
+
+<h2>People</h2>
+{% if g.photo %}<figure class="group-photo"><img src="{{ g.photo | relative_url }}" alt="Members of the Spencer Research Group"></figure>{% endif %}
+<ul class="entries">
+{% for p in g.members %}
+  <li class="entry"><span class="title">{% if p.url %}<a href="{{ p.url | relative_url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</span>{% if p.role %} <span class="meta">· {{ p.role }}</span>{% endif %}</li>
+{% endfor %}
+</ul>
+
+<h2>Papers</h2>
+<ul class="entries">
+{% for p in g.papers %}
+<li class="entry">
+  <div class="title"><a href="https://arxiv.org/abs/{{ p.arxiv }}">{{ p.title }}</a></div>
+  <div class="meta">{{ p.authors | array_to_sentence_string }}. {% if p.journal != "" %}{% if p.doi != "" %}<a href="https://doi.org/{{ p.doi }}">{{ p.journal }}</a>{% else %}{{ p.journal }}{% endif %}{% else %}Preprint {{ p.year }}{% endif %}</div>
+  <div class="links"><a href="https://arxiv.org/pdf/{{ p.arxiv }}">pdf</a><a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a></div>
+</li>
+{% endfor %}
+{% for d in g.dissertations %}
+<li class="entry">
+  <div class="title"><a href="{{ d.url }}">{{ d.author }}: {{ d.kind }}</a></div>
+</li>
+{% endfor %}
+</ul>
+
+<h2>Talks</h2>
+<ul class="entries">
+{% for t in g.talks %}
+<li class="entry">
+  <div class="title">{{ t.place }} {{ t.year }}</div>
+  <div class="meta">{{ t.speaker }} · {% if t.event_url %}<a href="{{ t.event_url }}">{{ t.event }}</a>{% else %}{{ t.event }}{% endif %}</div>
+  <div class="links">{% for l in t.links %}<a href="{{ l.url | relative_url }}">{{ l.label }}</a>{% endfor %}</div>
+</li>
+{% endfor %}
+</ul>

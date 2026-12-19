@@ -21,6 +21,7 @@ nav:
   - { title: Research, url: /research/ }
   - { title: Papers,   url: /papers/ }
   - { title: Talks,    url: /talks/ }
+  - { title: SRG,      url: /srg/ }
   - { title: Teaching, url: /teaching/ }
   - { title: CV,       url: /cv/ }
   - { title: Contact,  url: /contact/ }

@@ -1,0 +1,230 @@
+# Spencer Research Group: data for the /srg/ page.
+# members:  name, optional role and url (shown in this order)
+# papers:   group papers (not only mine), newest first
+# talks:    speaker is a first name; links: list of {label, url}
+# The "In memoriam" text lives in _includes/in-memoriam.txt
+
+photo: /assets/img/SRG.jpg
+members:
+
+- {name: José Figueroa-O'Farrill, url: /}
+
+- {name: Paul de Medeiros}
+
+- {name: Andrea Santi}
+
+- {name: Andrew Beckett}
+dissertations:
+
+- {author: Andrew Beckett, kind: MSc dissertation, url: 'https://webhomes.maths.ed.ac.uk/~jmf/SRG/papers/ABDiss.pdf'}
+
+- {author: Andrew Beckett, kind: 'PhD thesis, University of Edinburgh', url: 'https://era.ed.ac.uk/handle/1842/41754'}
+papers:
+
+- title: Killing (super)algebras for generalised spin manifolds
+  authors: [Andrew D.K. Beckett]
+  year: 2025
+  journal: ''
+  arxiv: '2511.07246'
+  doi: ''
+
+- title: Notes on generalised spin structures
+  authors: [Andrew D.K. Beckett]
+  year: 2025
+  journal: ''
+  arxiv: '2511.03627'
+  doi: ''
+
+- title: Fermionic Spencer Cohomologies of D=11 Supergravity
+  authors: [C.A. Cremonini, P.A. Grassi, R. Noris, L. Ravera, A. Santi]
+  year: 2024
+  journal: Adv. Theor. Math. Phys. 30 (2026) 1135
+  arxiv: '2411.16869'
+  doi: 10.4310/ATMP.260604113358
+
+- title: Killing Superalgebras in 2 Dimensions
+  authors: [Andrew D.K. Beckett]
+  year: 2024
+  journal: SIGMA 21 (2025) 082
+  arxiv: '2410.01765'
+  doi: 10.3842/SIGMA.2025.082
+
+- title: Killing (Super)Algebras Associated to Connections on Spinors
+  authors: [Andrew D.K. Beckett]
+  year: 2024
+  journal: SIGMA 21 (2025) 081
+  arxiv: '2409.11306'
+  doi: 10.3842/SIGMA.2025.081
+
+- title: Killing superalgebras for lorentzian five-manifolds
+  authors: [Andrew Beckett, José Figueroa-O'Farrill]
+  year: 2021
+  journal: JHEP 07 (2021) 209
+  arxiv: '2105.05775'
+  doi: 10.1007/JHEP07(2021)209
+
+- title: Remarks on highly supersymmetric backgrounds of 11-dimensional supergravity
+  authors: [Andrea Santi]
+  year: 2019
+  journal: ''
+  arxiv: '1912.10688'
+  doi: 10.1007/978-3-030-81296-6_12
+
+- title: Killing superalgebras for Lorentzian six-manifolds
+  authors: [Paul de Medeiros, José Figueroa-O'Farrill, Andrea Santi]
+  year: 2018
+  journal: J. Geom. Phys. 132 (2018) 13
+  arxiv: '1804.00319'
+  doi: 10.1016/j.geomphys.2018.05.019
+
+- title: On the algebraic structure of Killing superalgebras
+  authors: [José Figueroa-O'Farrill, Andrea Santi]
+  year: 2016
+  journal: Adv. Theor. Math. Phys. 21 (2017) 1115
+  arxiv: '1608.05915'
+  doi: 10.4310/ATMP.2017.v21.n5.a1
+
+- title: Killing superalgebras for Lorentzian four-manifolds
+  authors: [Paul de Medeiros, José Figueroa-O'Farrill, Andrea Santi]
+  year: 2016
+  journal: JHEP 06 (2016) 106
+  arxiv: '1605.00881'
+  doi: 10.1007/JHEP06(2016)106
+
+- title: Eleven-dimensional supergravity from filtered subdeformations of the Poincaré superalgebra
+  authors: [José Figueroa-O'Farrill, Andrea Santi]
+  year: 2015
+  journal: J. Phys. A 49 (2016) 295204
+  arxiv: '1511.09264'
+  doi: 10.1088/1751-8113/49/29/295204
+
+- title: Spencer cohomology and 11-dimensional supergravity
+  authors: [José Figueroa-O'Farrill, Andrea Santi]
+  year: 2015
+  journal: Commun. Math. Phys. 349 (2017) 627
+  arxiv: '1511.08737'
+  doi: 10.1007/s00220-016-2700-1
+talks:
+
+- year: 2025
+  place: Będlewo
+  speaker: Andrea
+  event: 'Frontiers of Lie Theory: Computational Aspects and Applications'
+  event_url: https://sites.google.com/impan.pl/frontiers-of-lie-theory/home-page
+  links:
+  - {label: slides, url: 'https://webhomes.maths.ed.ac.uk/~jmf/SRG/slides/bedlewo.pdf'}
+
+- year: 2020
+  place: Antofagasta
+  speaker: José
+  event: Seminario de Geometría y Física Matemática
+  event_url: https://mathseminars.org/talk/SGFM/3/
+  links:
+  - {label: slides, url: /talks/2020-05-ucn.pdf}
+
+- year: 2020
+  place: Vienna
+  speaker: José
+  event: Zoom seminar, University of Vienna
+  links:
+  - {label: slides, url: 'https://www.maths.ed.ac.uk/~jmf/CV/Seminars/Vienna2020.pdf'}
+
+- year: 2020
+  place: Abu Dhabi
+  speaker: José
+  event: M-theory and Mathematics
+  event_url: https://hisham-sati.github.io/M-theory-and-Mathematics/
+  links:
+  - {label: notes, url: 'https://www.maths.ed.ac.uk/~jmf/CV/Seminars/AbuDhabi2020.pdf'}
+
+- year: 2019
+  place: Luxembourg
+  speaker: José
+  event: Superconference
+  event_url: http://math.uni.lu/SuperWork/SuperConference.html
+  links:
+  - {label: notes, url: 'https://www.maths.ed.ac.uk/~jmf/CV/Seminars/Luxembourg2019.pdf'}
+
+- year: 2019
+  place: Freiburg
+  speaker: José
+  event: Geometry seminar, University of Freiburg
+  links:
+  - {label: notes, url: 'https://www.maths.ed.ac.uk/~jmf/CV/Seminars/Freiburg2019.pdf'}
+
+- year: 2019
+  place: Srní
+  speaker: Andrea
+  event: 39th Winter School of Geometry and Physics
+  event_url: https://conference.math.muni.cz/srni/files/archiv/2019/
+  links:
+  - {label: slides, url: 'https://webhomes.maths.ed.ac.uk/~jmf/SRG/slides/Srni2019.pdf'}
+
+- year: 2018
+  place: Tromsø
+  speaker: Andrea
+  event: Sophus Lie Seminar, UiT
+  event_url: https://math.uit.no/seminar/ABSTR/sched18.html
+  links:
+  - {label: slides, url: 'https://webhomes.maths.ed.ac.uk/~jmf/SRG/slides/SLSUiT2018.pdf'}
+
+- year: 2018
+  place: SCGP, Stony Brook
+  speaker: José
+  event: SuperMartin 2018
+  event_url: http://scgp.stonybrook.edu/archives/24606
+  links:
+  - {label: video, url: 'http://scgp.stonybrook.edu/video/video.php?id=3784'}
+
+- year: 2018
+  place: Hamburg
+  speaker: José
+  event: Field equations on lorentzian spacetimes
+  event_url: https://www.math.uni-hamburg.de/projekte/fe2018/
+  links:
+  - {label: notes, url: 'https://www.maths.ed.ac.uk/~jmf/CV/Seminars/Hamburg2018.pdf'}
+
+- year: 2017
+  place: Hamburg
+  speaker: Andrea
+  event: String Math 2017
+  event_url: https://stringmath2017.desy.de
+  links:
+  - {label: video, url: 'https://youtu.be/VE4Zhd8MWIs'}
+
+- year: 2017
+  place: London
+  speaker: José
+  event: Chris Hull's 60th birthday conference
+  event_url: https://plato.tp.ph.ic.ac.uk/conferences/hull60/
+  links:
+  - {label: slides, url: /talks/2017-04-hull-fest.pdf}
+
+- year: 2017
+  place: Torino
+  speaker: José
+  event: Inaugural conference of the Arnold-Regge Center
+  links:
+  - {label: slides, url: /talks/2017-03-arc.pdf}
+
+- year: 2016
+  place: Hannover
+  speaker: José
+  event: Colloquium, Leibniz Universität Hannover
+  links:
+  - {label: slides, url: /talks/2016-06-hannover.pdf}
+
+- year: 2016
+  place: Paris
+  speaker: José
+  event: Rencontres Théoriciennes, IHP
+  links:
+  - {label: write-up, url: /talks/2016-02-ihp-writeup.pdf}
+  - {label: blackboards, url: 'https://webhomes.maths.ed.ac.uk/~jmf/SRG/images/IHPBoard.jpg'}
+
+- year: 2015
+  place: Madrid
+  speaker: José
+  event: Seminar at the Hitchin Lab, ICMAT
+  links:
+  - {label: write-up, url: /talks/2015-12-icmat-writeup.pdf}
