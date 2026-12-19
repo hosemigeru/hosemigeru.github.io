@@ -355,3 +355,45 @@
   event: Geometry Conference in Honour of Nigel Hitchin
   place: CSIC, Madrid
   slides: /talks/2006-09-hitchin60-madrid.pdf
+
+- date: 1995-12-08
+  when: "1995"
+  title: Stringy geometry
+  event: General-audience talk
+  place: Queen Mary and Westfield College, London
+  abstract: How string theory alters our geometrical intuition. (A little dated now, written as the second superstring revolution was unfolding.)
+  slides: /talks/1995-stringy-geometry.pdf
+
+- date: 2003-11-20
+  title: Can we hear the shape of the universe?
+  event: PG Colloquium
+  place: School of Mathematics, University of Edinburgh
+  abstract: How to listen to the shape of the universe in the cosmic microwave background.
+  slides: /talks/2003-11-pg-colloquium.pdf
+
+- date: 2007-03-19
+  title: Space, the final frontier
+  subtitle: A mathematical exploration of space
+  event: Talk for Edinburgh mathematics undergraduates
+  abstract: A light-hearted tour of the notion of space from Newton to the present day.
+  slides: /talks/2007-03-mathsoc.pdf
+
+- date: 2010-12-06
+  title: 4,000 years of ADE
+  place: Warwick
+  abstract: ADE classifications, from Platonic solids and Kepler to finite subgroups of unit quaternions and the physics of M2-branes.
+  slides: /talks/2010-12-warwick-ade.pdf
+
+- date: 2013-02-22
+  title: What is the Higgs boson?
+  event: Innovative Learning Week
+  place: School of Mathematics, University of Edinburgh
+  abstract: An introduction to the Higgs mechanism for undergraduate mathematics students.
+  slides: /talks/2013-02-higgs-ilw.pdf
+
+- date: 2013-12-05
+  title: La geometría sagrada del Japón
+  language: Spanish
+  place: Universidad de Murcia
+  abstract: The mathematics of Edo-period Japan (wasan) and the votive tablets (sangaku) hung in temples and shrines.
+  slides: /talks/2013-12-murcia-sangaku.pdf
