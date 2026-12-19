@@ -397,3 +397,46 @@
   place: Universidad de Murcia
   abstract: The mathematics of Edo-period Japan (wasan) and the votive tablets (sangaku) hung in temples and shrines.
   slides: /talks/2013-12-murcia-sangaku.pdf
+
+- date: 2004-02-04
+  when: 4–6 February 2004
+  title: Quotienting string backgrounds
+  subtitle: Three lectures
+  event: Supercordas do Noroeste
+  place: Oviedo
+  slides: /talks/2004-02-oviedo.pdf
+
+- date: 2003-10-01
+  when: October 2003
+  title: Supersymmetric space forms
+  place: CIRM, Luminy
+  abstract: Colloquium-style talk for mathematicians on the classification of maximally supersymmetric supergravity backgrounds.
+  slides: /talks/2004-space-forms.pdf
+
+- date: 2004-01-15
+  when: January 2004
+  title: Supersymmetric space forms
+  event: Mathematics Colloquium
+  place: University of Bath
+  abstract: Colloquium-style talk for mathematicians on the classification of maximally supersymmetric supergravity backgrounds.
+  slides: /talks/2004-space-forms.pdf
+
+- date: 2003-04-01
+  title: Classification results on supergravity vacua
+  event: Seminar
+  place: Rutgers University
+  abstract: Seminar version of "Supersymmetric space forms" for audiences familiar with supergravity and string theory.
+  slides: /talks/2004-supergravity-vacua.pdf
+
+- date: 2004-01-01
+  when: 2003–04
+  title: Parallelisable string backgrounds
+  abstract: Seminar for experts.
+  slides: /talks/2004-parallelisable.pdf
+
+- date: 2003-01-01
+  when: "2003"
+  title: Symmetric spaces, Penrose limits and maximal supersymmetry
+  place: Center for Advanced Mathematical Sciences, American University of Beirut
+  abstract: Expository talk for a general physics audience on supersymmetric solutions of supergravity theories.
+  writeup: /talks/2003-beirut-writeup.pdf
