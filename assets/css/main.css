@@ -75,3 +75,6 @@ main { min-height: 60vh; }
 
 .topics dt { font-weight: 600; margin-top: 1rem; }
 .topics dd { margin: .2rem 0 0; color: var(--muted); }
+
+/* research banner */
+.banner { width: 100%; height: auto; display: block; margin: 1.5rem 0 .5rem; }
