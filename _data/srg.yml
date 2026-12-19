@@ -21,6 +21,13 @@ dissertations:
 - {author: Andrew Beckett, kind: 'PhD thesis, University of Edinburgh', url: 'https://era.ed.ac.uk/handle/1842/41754'}
 papers:
 
+- title: N-extended Killing superalgebras for lorentzian three-manifolds
+  authors: [Paul de Medeiros, José Figueroa-O'Farrill]
+  year: 2026
+  journal: ''
+  arxiv: '2612.06484'
+  doi: ''
+
 - title: Killing (super)algebras for generalised spin manifolds
   authors: [Andrew D.K. Beckett]
   year: 2025

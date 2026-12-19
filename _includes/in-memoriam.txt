@@ -1,5 +1,5 @@
 The Spencer Research Group arose organically during the pandemic,
-where the four of us met on Zoom to discuss the Spencer-cohomological
+when the four of us met on Zoom to discuss the Spencer-cohomological
 approach to supersymmetry and supergravity: Andrea in Italy, Paul in
 Norway and Andrew and I (José) in Edinburgh but "socially distanced".
 Despite what the screenshot from one of our zoom sessions might
@@ -7,51 +7,46 @@ otherwise suggest, our sessions were usually lots of fun and mostly
 due to Paul's unique sense of humour.
 
 Paul started his PhD at QMW (now QMUL) just after I had left QMW to
-come to Edinburgh.  Our [first paper together]{http://arxiv.org/abs/hep-th/0111190}
-was a collaboration also involving Chris Hull and Bill Spence, who would eventually
+come to Edinburgh.  Our [first paper
+together](http://arxiv.org/abs/hep-th/0111190) was a collaboration
+also involving Chris Hull and Bill Spence, who would eventually
 supervise Paul's PhD.  We kept in touch and I even visited him in
 Swansea when he was a postdoc there, but we didn't collaborate again
 until he came to Edinburgh as a William Gordon Seggie-Brown
 Fellow. This was in 2008 during the heady days of 3-algebras and
 three-dimensional superconformal Chern--Simons theories.  Together
 with my two students Elena Méndez-Escobar and Patricia Ritter we
-formed a 3-algebraic quartet who enjoyed a very productive period.  This
-coincided with an extended sabbatical of mine, first in Valencia in 2008
-(where I was joined briefly by Elena and Patricia) and IPMU (now Kavli
-IPMU) in Japan in 2009, where I was joined by Paul and Elena.
+formed a 3-algebraic quartet who enjoyed a very productive period.
 
-It is fair to say that Japan made a big impression on Paul.  Both of us,
-living normally in Britain, were amazed by the punctuality of Japanese
-trains and would enjoy making plans to meet at stations in
-Tokyo at times which were precise to the minute.  He also found the
-accent of the English announcer on the Tsukuba Express very pleasant.  (He
-clearly was not alone, because I have since encountered her voice in
-a number of other Japanese train lines, often far from the Kanto
-region.)  Paul left Japan with a new appreciation of the kendama,
-something in which he became something of a true master!
+In 2009 Paul joined me at IPMU in Japan, and it is fair to say that
+Japan made a big impression on him.  Both of us, living normally in
+Britain, were amazed by the punctuality of Japanese trains and would
+enjoy making plans to meet at stations in Tokyo at times which were
+precise to the minute.  He also found the accent of the English
+announcer on the Tsukuba Express very pleasant.  Paul left Japan with
+a new appreciation of the kendama, something at which he become a true
+master!
 
-We continued collaborating, but for a while our research paths
-diverged, until conveging again in about 2015 during the Spencer
-cohomology period.  Our first paper had a priori nothing to do with
-Spencer cohomology it was about constructing ten-dimensional
-supersymmetric Yang--Mills theory on conformal supergravity
-backgrounds.  Later, already when we were collaborating on
-Spencer-related topics, we calculated the Spencer cohomology of the
-ten-dimensional Type I Poincaré superalgebra and were surprised to
-discover that the resulting superconnection was precisely the one
-defining the conformal supergravity backgrounds of our earlier paper!
+After that our research paths diverged for a while, until they
+converged again around 2015.  Our first paper of that period was about
+constructing ten-dimensional supersymmetric Yang--Mills theory on
+conformal supergravity backgrounds.  Later we calculated the Spencer
+cohomology of the ten-dimensional Type I Poincaré superalgebra and
+were surprised to discover that the resulting superconnection was
+precisely the one defining the conformal supergravity backgrounds of
+our earlier paper!
 
 Paul went on to an open-ended position at UiS in Norway, where I
 visited him on many occasions, a couple of times with Andrew.  Paul
 and I would go on to publish two more papers together with Andrea, but
-Paul (and often I) did many calculations which might one day see the
-light of day.
+Paul (and often I) did many calculations which may yet see the light
+of day.  One has appeared recently and I hope more will follow.
 
 Tragically, Paul died in Stavanger on Monday 24 March 2025, a few days
 shy of his 48th birthday.  To say he died in his prime would be true
 in many senses.  We had this running joke every time one of us had a
 "prime" birthday, that we were in our Nth prime.  Paul reached his
-14th prime and he congratulated me when I reached my 18th prime.  (We
+15th prime and he congratulated me when I reached my 18th prime.  (We
 even joked when I turned 57 that I had reached my "Grothendieck
 prime".)
 
