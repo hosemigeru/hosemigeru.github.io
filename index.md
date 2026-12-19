@@ -4,7 +4,7 @@ title: Home
 ---
 
 <div class="intro">
-  <img src="{{ '/assets/img/photo.jpeg' | relative_url }}" alt="José Figueroa-O'Farrill" onerror="this.remove()">
+  <img src="{{ '/assets/img/photo.jpeg' | relative_url }}" alt="José Miguel Figueroa-O'Farrill" onerror="this.remove()">
   <div>
     <h1>{{ site.author.name }}</h1>
     <p class="position">{{ site.author.position }}<br>
